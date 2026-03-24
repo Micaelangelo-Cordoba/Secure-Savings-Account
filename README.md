@@ -23,9 +23,10 @@ How to Run:
    cd Secure-Savings-Account
 
 3. Compile the source code using g++
+   
    g++ -std=c++20 main.cpp -o BankingApp
 
-4. Execute the program:
+5. Execute the program:
    ./BankingApp
 
 
