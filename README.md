@@ -20,10 +20,11 @@ How to Run:
    git clone https://github.com/Micaelangelo-Cordoba/Secure-Savings-Account.git
 
 2. Navigate to the project Directory:
+   cd Secure-Savings-Account
    cd 'Savings_Account_(Midterm_Project)'
 
 
-3. Compile the source code using g++
+4. Compile the source code using g++
    
    g++ -std=c++20 main.cpp -o BankingApp
 
