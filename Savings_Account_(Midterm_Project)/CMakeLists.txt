@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 4.1)
+project(Savings_Account_Midterm_Project)
+
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_executable(Savings_Account_Midterm_Project main.cpp)
