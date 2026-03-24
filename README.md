@@ -20,7 +20,9 @@ How to Run:
    git clone https://github.com/Micaelangelo-Cordoba/Secure-Savings-Account.git
 
 2. Navigate to the project Directory:
+
    cd Secure-Savings-Account
+   
    cd 'Savings_Account_(Midterm_Project)'
 
 
